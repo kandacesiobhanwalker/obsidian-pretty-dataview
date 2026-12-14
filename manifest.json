@@ -3,7 +3,7 @@
   "name": "Pretty Dataview",
   "version": "0.0.2",
   "minAppVersion": "1.5.0",
-  "description": "Render direct inline Dataview list properties as pills using Pretty Properties colours.",
+  "description": "Style your data queries",
   "author": "Kandace",
   "authorUrl": "https://github.com/kandacesiobhanwalker/obsidian-pretty-dataview",
   "isDesktopOnly": false
