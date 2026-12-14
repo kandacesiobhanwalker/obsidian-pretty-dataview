@@ -1,0 +1,19 @@
+.dvp-pills {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3em;
+  vertical-align: baseline;
+}
+.dvp-pills > .dvp-pill {
+  display: inline-block;
+  padding: var(--pill-padding-y, 2px) var(--pill-padding-x, 8px);
+  border-radius: var(--pill-radius, 999px);
+  background: var(--dvp-bg, var(--pill-background, var(--background-modifier-hover)));
+  color: var(--dvp-fg, var(--pill-color, var(--text-normal)));
+  font-size: var(--pill-font-size, 0.9em);
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
